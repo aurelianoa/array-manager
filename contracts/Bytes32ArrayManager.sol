@@ -42,7 +42,7 @@ abstract contract Bytes32ArrayManager is IArrayManager {
         bytes32[] storage _array, 
         uint index
     ) internal {
-        if(index > _array.length) return;
+        if(index >= _array.length) return;
         _array[index] = _array[_array.length - 1];
         _array.pop();
     }
